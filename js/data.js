@@ -1,6 +1,6 @@
 const textOne = "Vladyslav";
 const textTwo = "Buianov";
-const resultOne = (textOne && textTwo !== "") ? "Обидва поля заповнені" : "Не всі поля заповнені";
+const resultOne = (textOne !=="" && textTwo !== "") ? "Обидва поля заповнені" : "Не всі поля заповнені"
 console.log(resultOne);
 const numOne = Math.random() * (10 - 1) + 1;
 const numTwo = Math.random() * (9 - 1) + 1;
